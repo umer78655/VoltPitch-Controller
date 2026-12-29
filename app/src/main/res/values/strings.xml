@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">VoltPitch</string>
+    <string name="app_subtitle">Wireless Controller</string>
+    <string name="home_scan_cta">Scan QR Code</string>
+    <string name="home_instruction">Scan the QR code shown on the game screen in your browser.</string>
+    <string name="home_mode_1p2">1 Phone · 2 Players</string>
+    <string name="home_mode_2p2">2 Phones · 2 Players</string>
+
+    <string name="scanner_title">Scan Game QR</string>
+    <string name="scanner_hint">Align the QR code from VoltPitch inside the frame</string>
+    <string name="scanner_permission_title">Camera Access Needed</string>
+    <string name="scanner_permission_body">VoltPitch needs your camera to scan the connection QR code shown in your browser game.</string>
+    <string name="scanner_permission_denied_body">Camera access is disabled. Allow camera permission in Settings to scan the game QR code.</string>
+    <string name="scanner_grant_permission">Allow Camera</string>
+    <string name="scanner_open_settings">Open Settings</string>
+    <string name="scanner_invalid_title">Invalid QR code</string>
+    <string name="scanner_invalid_generic">This QR code doesn\'t match the VoltPitch connection format.</string>
+    <string name="scanner_scan_again">Scan Again</string>
+    <string name="scanner_torch_toggle">Toggle flashlight</string>
+    <string name="scanner_back">Back</string>
+
+    <string name="connecting_title">Connecting…</string>
+    <string name="connecting_subtitle">Joining VoltPitch match</string>
+    <string name="connected_title">CONNECTED</string>
+    <string name="connected_mode_single">SPLIT · P1 &amp; P2</string>
+    <string name="connected_mode_p1">PLAYER 1 · BLUE</string>
+    <string name="connected_mode_p2">PLAYER 2 · ORANGE</string>
+    <string name="connection_failed_title">Connection Failed</string>
+    <string name="connection_retry">Try Again</string>
+
+    <string name="hud_reconnecting">Reconnecting…</string>
+    <string name="hud_disconnect">Disconnect</string>
+    <string name="hud_disconnect_title">Leave Match?</string>
+    <string name="hud_disconnect_body">Your phone will disconnect from this VoltPitch game session.</string>
+    <string name="hud_stay">Keep Playing</string>
+    <string name="hud_leave">Disconnect</string>
+    <string name="hud_p1_label">P1</string>
+    <string name="hud_p2_label">P2</string>
+    <string name="hud_ping_stale">STALE</string>
+    <string name="hud_ping_ms">%1$dms</string>
+    <string name="hud_live">LIVE</string>
+
+    <string name="ctrl_jump">JUMP</string>
+    <string name="ctrl_boost">BOOST</string>
+    <string name="ctrl_drift">DRIFT</string>
+    <string name="ctrl_power_shot">POWER</string>
+    <string name="ctrl_power_ready">READY</string>
+    <string name="ctrl_power_cd">%1$ds</string>
+    <string name="ctrl_drive_steer">DRIVE / AIR</string>
+    <string name="ctrl_p1_header">P1 · BLUE</string>
+    <string name="ctrl_p2_header">P2 · ORANGE</string>
+</resources>
